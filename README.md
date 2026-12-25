@@ -1,7 +1,7 @@
 # my-first-project
-#PRODUCTION PROCESS OF RAMRAJ COTTON
+# PRODUCTION PROCESS OF RAMRAJ COTTON
 
-#**OBJECTIVE**
+# OBJECTIVE
 
 To study the production process at Ramraj Cotton, understand different manufacturing methods and techniques, and gain practical knowledge of garment production operations.
 

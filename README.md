@@ -12,7 +12,7 @@ To study the production process at Ramraj Cotton, understand different manufactu
 - Gained knowledge of CAD programs and cut pattern checking.
 - Learned about label stitching and elastic stitching in garment finishing.
 
-# KEY LEARNING
+# KEY LEARNINGS
 
 Gained practical knowledge of garment production processes, quality checking, and different manufacturing techniques.
 
